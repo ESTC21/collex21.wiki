@@ -6,6 +6,11 @@ After Clicking on My ESTC21, the first thing you will see in the middle of the p
 ### **Saved Searches**
 
 
+### **My Tags**
+
+On the right side of the page you will see a section titled **My Tags**. Beneath you will see a list of all the tags that you have made. You are also able to filter or search for a specific tag by clicking on **Filter Tags** and then searching by the name of the tag or by using just a keyword. 
+
+
 ### **My Discussions**
 
 
@@ -13,5 +18,4 @@ After Clicking on My ESTC21, the first thing you will see in the middle of the p
 
 
 ### **My Groups**
-
 
