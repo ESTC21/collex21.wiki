@@ -10,3 +10,8 @@ You will also see all of your saved searches at the bottom, and have the option 
 
 ### **Sorting and Refining Search Results**
 After clicking **search** you will be given a list of results which you can then sort based on relevancy, title, name, or date. There is also the option at the top of the page to refine your search further by adding or eliminating a term. In the search bar, type in the keyword and choose either **AND** or **NOT** in the drop down menu. You can click on **New Search** at any time to clear the results and start with a fresh search.
+
+### **Saving Searches**
+Once you search for something, you will have the option to save your search.
+
+In order to view your list of saved searches, click on the **Search** tab on the upper right hand side of the screen. Below, the search options, is a list of all saves searches. You can click on any one of them to pull up that search. 
