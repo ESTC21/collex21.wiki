@@ -15,7 +15,9 @@ On the right side of the page you will see a section titled **My Tags**. Beneath
 
 
 ### **My Exhibits**
-
+Below **My Exhibits**, click on the link **Create New Exhibit**. Following the steps, you will first title your exhibit, and then upload any relevant Microsoft Words Documents (if applicable). Next, you will be able to add any objects to your exhibit. For the third step, you will choose a url for the exhibit and then paste a link to a thumbnail image. You will also have the option to choose the thumbnail from your collected objects. Once all of this is complete, click **Create Exhibit**. Your new exhibit will now be listed under **My Exhibits**. 
 
 ### **My Groups**
+Below **My Groups**, you have the option to either click on the link **Create Group** or **Browse Groups**. In order to start a new group, click on **Create Group**. First, create a title for your group, and then write a description. Then, choose if you want the membership shown **To ALL** or just **To Admins** and then select the type of group (**Community, Classroom,** or **Peer Reviewed**). In the next step, you can add people to your group either by their username or their email address. Then click **Create Group** and your new group will be listed under **My Groups**.
 
+In addition to creating a new group, you also have the option of searching already formed groups. Click on **Browse Groups** and then click on any of the listed groups to get more information on them.   
