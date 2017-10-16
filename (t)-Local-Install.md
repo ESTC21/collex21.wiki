@@ -1,9 +1,7 @@
-# Local Install
-
 1. Download this project to your local development area.
 2. Copy config/database.example.yml to config/database.yml.
 3. Copy config/site.example.yml to config/site.yml.
-4. Modify those two files to suit your server and your needs. There are comments in them. **DO NOT CHECK THEM IN!**
+4. Modify those two files to suit your server and your needs. There are comments in them.
 5. The first time you run, you will have to run `bundle install`.
 6. Next, you must configure the database, and bootstrap some necessary data into the system. This is done with the by running the following:
 
