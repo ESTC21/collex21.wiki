@@ -1,4 +1,4 @@
-As an Admin, you have control over the catalog users. Click on the **admin** link in the menu bar on the top left side. You will see a new screen with a green admin related features menu. 
+As an admin, you have control over the catalog users. Click on the **admin** link in the menu bar on the top left side. You will see a new screen with a green admin related features menu. 
 
 ### **User Roles**
 
