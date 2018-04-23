@@ -1,4 +1,33 @@
-As an admin, you have the capability to add annotations to SOLR indexes, add feedback on annotations submitted by scholars, and approve or disapprove annotations submitted by scholars. Annotations submitted by admin are self-approved. 
+The Collex21 system has several levels of users, each with their own permissions as related to the Annotation system.  (These permissions are managed through the Catalog21 admin interface.) 
+
+In the ESTC21 ecosystem there are 4 user roles defined as follows:
+
+* Admin
+* Bibliographer
+* Scholar
+* User
+
+As currently configured, users with the role **Admin** and **Bibliographer** share the same permissions.  These permissions can be modified via the admin interface.  They are:
+
+* Can search solr indexes.
+* Can add annotations to solr indexes.
+* Can add feedback on annotations submitted by scholars.
+* Can Review, Approve or Disapprove the contributions (annotations) submitted by scholars.
+* Annotations added by admin or bibliographer are self approved.
+
+Users with role Scholar:
+
+* Can search solr indexes.
+* Can add annotations to solr indexes.
+* Can add feedback on annotations submitted by other scholars.
+* Can see annotation feedback history.
+
+Users with role User (Read-only Access):
+
+* Can search solr indexes.
+* Can see annotation history.
+* Cannot contribute to solr indexes.
+* Cannot add feedback to solr indexes.
 
 ### **Review Contributions**
 
